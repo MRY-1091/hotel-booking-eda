@@ -2,6 +2,25 @@
 
 Proyek analisis data eksploratif (EDA) dan dashboard interaktif menggunakan dataset `hotel_bookings.csv` untuk memahami pola pemesanan, harga kamar harian (`adr`), dan tingkat pembatalan reservasi antara City Hotel dan Resort Hotel.
 
+## Dashboard Interaktif
+
+Dashboard dapat diakses langsung melalui tautan berikut:
+- [Buka Dashboard Hotel Booking Demand (Streamlit)](https://hotel-booking-eda-shjw9mqhk4rjpknphrpdsc.streamlit.app)
+```[cite: 17, 32]
+
+### 2. Tambahan opsional (supaya makin rapi)
+* **Daftar `.gitignore` di `## Struktur Folder`:** saat ini sudah tercantum 5 file/folder, tinggal tambah satu baris `` - `.gitignore` — mengabaikan `.venv/`, cache Python, dan checkpoint Jupyter `` agar cocok persis dengan isi repository di GitHub.
+* **Sumber dataset:** tambahkan 1 baris di bawah deskripsi atau di bagian akhir bahwa dataset `hotel_bookings.csv` berasal dari Kaggle, serta catatan bahwa analisis tren bulanan difokuskan pada tahun penuh `2016`.
+* **Detail fitur baru (di baris 28):** di `README.md` sudah tertulis `` `adr` >= 5000 ``, tinggal selipkan sedikit keterangan bahwa kamu juga menambahkan kolom `total_tamu` dan `total_malam` (serta mempertahankan `total_malam = 0` sebagai catatan kemungkinan *day-use*).[cite: 17, 25, 30, 32]
+
+### Cara update ke GitHub
+Setelah mengedit dan menyimpan `README.md` di VS Code (`Ctrl + S`), jalankan 3 perintah ini di terminal `hotel-booking-eda>`:
+
+```powershell
+git add README.md
+git commit -m "Docs: add live Streamlit dashboard link to README"
+git push
+
 ## Struktur Folder
 - `data/hotel_bookings.csv` — dataset mentah (119.390 baris, 32 kolom)
 - `notebook.ipynb` — landasan teori, data cleaning, statistik deskriptif, visualisasi EDA, serta insight & kesimpulan
